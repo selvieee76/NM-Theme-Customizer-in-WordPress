@@ -12,13 +12,13 @@ function App() {
     titleText: "Welcome to My Theme Customizer",
   });
 
-  // Load saved settings
+  
   useEffect(() => {
     const saved = localStorage.getItem("themeSettings");
     if (saved) setSettings(JSON.parse(saved));
   }, []);
 
-  // Update settings
+  
   const handleChange = (key, value) => {
     const updated = { ...settings, [key]: value };
     setSettings(updated);
